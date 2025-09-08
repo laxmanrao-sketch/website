@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOCIAL-MEDIA-WEBSITES</title>
+    <style>
+        /* === BODY STYLING === */
+        body {
+            /* Set background image for entire page */
+            background-image: url(https://img.freepik.com/free-vector/circles-background-dark-tones_60389-166.jpg?semt=ais_hybrid&w=740);
+            background-repeat: no-repeat; /* Do not repeat the image */
+            background-size: cover;       /* Scale image to cover full background */
+            text-rendering: geometricPrecision; /* Improve text clarity */
+            font-family: 'Times New Roman', Times, serif; /* Set font */
+            font-weight: bolder;          /* Make text bold */
+        }
+
+        /* === TOP NAVIGATION BAR === */
+        .navbar {
+            background-color: rgba(163, 218, 169, 0.855); /* Light greenish semi-transparent */
+            overflow: hidden;               /* Prevent content from overflowing */
+            display: flex;                  /* Arrange nav items in a row */
+            justify-content: center;        /* Center items horizontally */
+            padding: 14px 0;                /* Add vertical padding */
+            position: fixed;                /* Fix nav bar to top of screen */
+            width: 100%;                    /* Full width of screen */
+            top: 0;                         /* Stick to top */
+            z-index: 1000;                  /* Stay above other content */
+        }
+
+        /* === LINKS INSIDE TOP NAVBAR === */
+        .navbar a {
+            color: white;                   /* White text */
+            text-align: center;             /* Center text inside link */
+            padding: 14px 20px;             /* Padding around text */
+            text-decoration: none;          /* Remove underline */
+            font-size: 17px;                /* Font size */
+            transition: background-color 0.3s; /* Smooth hover effect */
+        }
+
+        /* === HOVER EFFECT FOR TOP NAV LINKS === */
+        .navbar a:hover {
+            background-color: #575757;      /* Dark gray background on hover */
+            border-radius: 4px;             /* Rounded corners */
+        }
+
+        /* === SIDE NAVIGATION MENU === */
+        .sidenav {
+            height: 100%;                   /* Full height of viewport */
+            width: 220px;                   /* Fixed width for sidebar */
+            position: fixed;                /* Fix to left side of screen */
+            top: 60px;                      /* Start below the top navbar (which is ~60px) */
+            left: 0;                        /* Align to left edge */
+            background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black */
+            padding-top: 20px;              /* Padding at the top inside sidebar */
+            overflow-x: hidden;             /* Prevent horizontal scroll */
+        }
+
+        /* === LINKS INSIDE SIDE NAVIGATION === */
+        .sidenav a {
+            padding: 10px 20px;             /* Space inside each link */
+            text-decoration: none;          /* Remove underline */
+            font-size: 16px;                /* Font size */
+            color: #f1f1f1;                 /* Light gray text */
+            display: block;                 /* Make links take full width */
+            transition: 0.3s;               /* Smooth hover effect */
+        }
+
+        /* === HOVER EFFECT FOR SIDE NAV LINKS === */
+        .sidenav a:hover {
+            background-color: #575757;      /* Highlight on hover */
+            border-radius: 4px;             /* Rounded corners */
+        }
+
+        /* === MAIN CONTENT AREA === */
+        .content {
+            margin-top: 60px;               /* Push content below top navbar */
+            margin-left: 240px;             /* Push content right to make space for sidebar */
+            padding: 20px;                  /* Space inside content area */
+            color: white;                   /* White text */
+        }
+
+    </style>
+</head>
+<body>
+    
+    <!-- === TOP NAVIGATION BAR === -->
+    <div class="navbar">
+        <a href="#home">Home</a>               <!-- Navigation link to Home -->
+        <a href="#projects">Projects</a>       <!-- Navigation link to Projects -->
+        <a href="#publications">Publications</a> <!-- Navigation link to Publications -->
+        <a href="#research">Research</a>       <!-- Navigation link to Research -->
+        <a href="#careers">Careers</a>         <!-- Navigation link to Careers -->
+        <a href="#contacts">Contacts</a>       <!-- Navigation link to Contacts -->
+    </div>
+
+    <!-- === SIDE NAVIGATION MENU FOR PROJECTS === -->
+    <div class="sidenav">
+        <a href="#project1">Project Alpha</a>    <!-- Link to specific project -->
+        <a href="#project2">Project Beta</a>
+        <a href="#project3">Project Gamma</a>
+        <a href="#project4">Project Delta</a>
+        <a href="#project5">Project Epsilon</a>
+    </div>
+    
+
+    <!-- === MAIN CONTENT AREA === -->
+    <div class="content">
+        <h1>Welcome to the Projects Section</h1>    <!-- Main heading -->
+        <p>Select a project from the sidebar to learn more.</p> <!-- Description -->
+    </div>
+    
+
+</body>
+</html>

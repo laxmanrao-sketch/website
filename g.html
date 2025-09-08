@@ -1,0 +1,130 @@
+<!DOCTYPE html>  
+<!-- Defines that this document is an HTML5 document -->
+
+<html lang="en">  
+<!-- Opens the HTML document, with language set to English -->
+
+<head>  
+  <!-- The head section contains metadata and settings for the page -->
+
+  <meta charset="UTF-8">  
+  <!-- Defines character encoding as UTF-8 (supports all characters, emojis, etc.) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <!-- Ensures the webpage is responsive on all devices, scales properly on mobile -->
+
+  <title>Login Page</title>  
+  <!-- Title of the page (appears on browser tab) -->
+
+  <style>  
+  /* Internal CSS starts here */
+
+    body {
+      margin: 0; /* Removes default page margin */
+      padding: 0; /* Removes default page padding */
+      font-family: Arial, sans-serif; /* Sets font style for the entire page */
+      background: linear-gradient(135deg, #4a90e2, #9013fe); /* Background gradient color */
+      height: 100vh; /* Full height of the viewport (100% screen height) */
+      display: flex; /* Uses Flexbox layout for alignment */
+      justify-content: center; /* Horizontally centers content */
+      align-items: center; /* Vertically centers content */
+    }
+
+    .login-container {
+      background: rgba(255, 255, 255, 0.1); /* Transparent white background */
+      backdrop-filter: blur(12px); /* Blurs background behind container (frosted glass effect) */
+      border-radius: 12px; /* Rounded corners */
+      padding: 40px 30px; /* Inside spacing: 40px top-bottom, 30px left-right */
+      width: 320px; /* Fixed width of the login box */
+      color: #fff; /* Text color set to white */
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* Drop shadow effect */
+    }
+    .login-container h2 {
+      text-align: center; /* Centers the heading */
+      margin-bottom: 25px; /* Adds spacing below heading */
+    }
+    .login-container input {
+      width: 100%; /* Input fields take full width of container */
+      padding: 12px; /* Inside spacing for input text */
+      margin: 8px 0; /* Space between input fields */
+      border: none; /* Removes default border */
+      border-radius: 6px; /* Rounded corners */
+      outline: none; /* Removes highlight when clicking */
+      font-size: 15px; /* Input text size */
+    }
+
+    .login-container input[type="text"],
+    .login-container input[type="password"] {
+      background: rgba(255, 255, 255, 0.2); /* Slightly transparent background */
+      color: #fff; /* White text inside input */
+    }
+
+    .login-container input::placeholder {
+      color: #eee; /* Placeholder text color (light gray) */
+    }
+
+    .login-container input[type="submit"] {
+      background: #4a90e2; /* Blue background color for button */
+      color: white; /* Button text color */
+      cursor: pointer; /* Shows hand cursor on hover */
+      font-weight: bold; /* Bold button text */
+      transition: background 0.3s; /* Smooth hover transition */
+    }
+
+    .login-container input[type="submit"]:hover {
+      background: #357ab7; /* Darker blue when hovered */
+    }
+
+    .login-container .links {
+      text-align: center; /* Centers the links section */
+      margin-top: 15px; /* Space above links */
+    }
+
+    .login-container .links a {
+      color: #fff; /* White link color */
+      text-decoration: none; /* Removes underline */
+      font-size: 14px; /* Link text size */
+    }
+
+    .login-container .links a:hover {
+      text-decoration: underline; /* Underline appears when hovered */
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Body section: actual content of the page -->
+
+  <div class="login-container">
+    <!-- Main container holding login box -->
+
+    <h2>Login</h2>
+    <!-- Title of the form -->
+
+    <form action="#" method="post">
+      <!-- Form starts, action="#" means no backend linked yet -->
+      <!-- method="post" sends data securely (not visible in URL) -->
+
+      <input type="text" placeholder="Username" name="username" required>
+      <!-- Input field for username, required means it must be filled -->
+
+      <input type="password" placeholder="Password" name="password" required>
+      <!-- Input field for password (hidden text) -->
+
+      <input type="submit" value="Login">
+      <!-- Submit button to send form data -->
+    </form>
+
+    <div class="links">
+      <!-- Extra links section -->
+
+      <p><a href="#">Forgot Password?</a></p>
+      <!-- Link for password recovery -->
+
+      <p>Don't have an account? <a href="#">Register</a></p>
+      <!-- Link to registration page -->
+    </div>
+  </div>
+
+</body>
+</html>
